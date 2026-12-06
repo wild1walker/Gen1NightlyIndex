@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-17T13:24:37Z",
+  "generated_at": "2026-12-06T00:02:09Z",
   "count": 4,
   "categories": [
     "GAMEPLAY",
@@ -69,8 +69,8 @@
         }
       },
       "downloads": {
-        "total": 856,
-        "as_of": "2026-11-17T13:24:33Z"
+        "total": 857,
+        "as_of": "2026-12-06T00:02:05Z"
       },
       "first_release": "2026-09-05T06:42:54Z",
       "last_release": "2026-09-07T22:01:11Z"
@@ -129,8 +129,8 @@
         }
       },
       "downloads": {
-        "total": 856,
-        "as_of": "2026-11-17T13:24:34Z"
+        "total": 857,
+        "as_of": "2026-12-06T00:02:05Z"
       },
       "first_release": "2026-09-05T06:42:54Z",
       "last_release": "2026-09-07T22:01:11Z"
@@ -182,8 +182,8 @@
         }
       },
       "downloads": {
-        "total": 856,
-        "as_of": "2026-11-17T13:24:33Z"
+        "total": 857,
+        "as_of": "2026-12-06T00:02:04Z"
       },
       "first_release": "2026-09-05T06:42:54Z",
       "last_release": "2026-09-07T22:01:11Z"
@@ -235,8 +235,8 @@
         }
       },
       "downloads": {
-        "total": 856,
-        "as_of": "2026-11-17T13:24:35Z"
+        "total": 857,
+        "as_of": "2026-12-06T00:02:06Z"
       },
       "first_release": "2026-09-05T06:42:54Z",
       "last_release": "2026-09-07T22:01:11Z"
@@ -321,8 +321,8 @@
         }
       },
       "downloads": {
-        "total": 856,
-        "as_of": "2026-11-17T13:24:36Z"
+        "total": 857,
+        "as_of": "2026-12-06T00:02:08Z"
       },
       "first_release": "2026-09-05T06:42:54Z",
       "last_release": "2026-09-07T22:01:11Z"
@@ -415,8 +415,8 @@
         }
       },
       "downloads": {
-        "total": 856,
-        "as_of": "2026-11-17T13:24:37Z"
+        "total": 857,
+        "as_of": "2026-12-06T00:02:09Z"
       },
       "first_release": "2026-09-05T06:42:54Z",
       "last_release": "2026-09-07T22:01:11Z"
